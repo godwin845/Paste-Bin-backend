@@ -1,0 +1,71 @@
+# -------------------------
+# Node.js
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -------------------------
+# Environment variables
+# -------------------------
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# -------------------------
+# Sequelize
+# -------------------------
+# Sequelize CLI config
+config/config.json
+
+# Migrations metadata (optional – ignore if auto-generated)
+sequelize-meta.json
+
+# -------------------------
+# Database
+# -------------------------
+# PostgreSQL dumps / backups
+*.sql
+*.dump
+
+# SQLite (in case used locally)
+*.sqlite
+*.sqlite3
+
+# -------------------------
+# Logs
+# -------------------------
+logs/
+*.log
+
+# -------------------------
+# Build / Cache
+# -------------------------
+dist/
+build/
+.cache/
+.tmp/
+
+# -------------------------
+# OS / Editor
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# -------------------------
+# Coverage
+# -------------------------
+coverage/
+
+# -------------------------
+# Misc
+# -------------------------
+*.pid
+*.seed
